@@ -37,5 +37,7 @@ public interface PlayerConstants {
     float ASPECT_RATIO_64_27 = 2.37f;
     float ASPECT_RATIO_221_1 = 2.21f;
     float ASPECT_RATIO_235_1 = 2.35f;
+    float ASPECT_RATIO_220_1 = 2.20f;
     float ASPECT_RATIO_239_1 = 2.39f;
+    float ASPECT_RATIO_240_1 = 2.40f;
 }
