@@ -645,9 +645,11 @@ public class AppDialogUtil {
         pairs.put("16:10", PlayerData.ASPECT_RATIO_16_10);
         pairs.put("21:9 (2.33:1)", PlayerData.ASPECT_RATIO_21_9);
         pairs.put("64:27 (2.37:1)", PlayerData.ASPECT_RATIO_64_27);
+        pairs.put("2.20:1", PlayerData.ASPECT_RATIO_220_1);
         pairs.put("2.21:1", PlayerData.ASPECT_RATIO_221_1);
         pairs.put("2.35:1", PlayerData.ASPECT_RATIO_235_1);
         pairs.put("2.39:1", PlayerData.ASPECT_RATIO_239_1);
+        pairs.put("2.40:1", PlayerData.ASPECT_RATIO_240_1);
 
         for (Entry<String, Float> entry: pairs.entrySet()) {
             options.add(UiOptionItem.from(entry.getKey(),
