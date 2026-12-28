@@ -2,7 +2,7 @@ name: Build Debug APK
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "master", "feature/manual-aspect-ratios" ]
   workflow_dispatch:
 
 jobs:
